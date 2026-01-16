@@ -2,9 +2,19 @@
 
 A minimal, AI-bootstrapped framework that enables AI agents to work autonomously on any software project.
 
+## Installation
+
+Run this from your project directory:
+
+```bash
+curl -sL https://raw.githubusercontent.com/madevara24/ai-devops-workflow-framework/master/install.sh | bash
+```
+
+> **Windows users**: Run this in Git Bash.
+
 ## Quick Start
 
-1. Copy the contents of `/template/` into your project
+1. Install the template (see above)
 2. Start an AI session
 3. Run `/beads:init`
 4. AI analyzes your project and generates tailored documentation
