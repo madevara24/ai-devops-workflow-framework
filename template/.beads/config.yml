@@ -1,0 +1,38 @@
+# Beads Configuration
+# This file is updated during /beads:init
+
+project:
+  name: ""           # Project name (set during init)
+  description: ""    # Brief description (set during init)
+
+issues:
+  prefix: ""         # Issue prefix, e.g., "API", "WEB" (auto-generated from name)
+  counter_start: 1   # Starting number for issues
+
+labels:
+  - backend
+  - frontend
+  - database
+  - api
+  - ui
+  - bug
+  - feature
+  - testing
+  - documentation
+  - infrastructure
+
+ai:
+  reference_docs:
+    - BOOTSTRAP.md
+    - CLAUDE.md
+    - docs/conventions/
+    - docs/adr/
+
+# Uncomment and configure for remote access
+# remote_access:
+#   enabled: false
+#   host: ai-{project}
+#   commands:
+#     status: "kubectl get pods"
+#     logs: "kubectl logs -f deployment/{service}"
+#     restart: "kubectl rollout restart deployment/{service}"
